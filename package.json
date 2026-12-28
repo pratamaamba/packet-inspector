@@ -1,0 +1,1 @@
+﻿{"name":"packet-inspector","private":true,"type":"module","scripts":{"start":"node src/index.mjs"}}
